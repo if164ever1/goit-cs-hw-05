@@ -1,0 +1,12 @@
+# Dependencies for asynchronous file sorter
+# All libraries are standard for Python 3.7+
+
+# asyncio - for asynchronous programming
+# argparse - for command line argument processing
+# logging - for logging
+# os - for operating system operations
+# shutil - for file copying
+# pathlib - for path operations
+# typing - for type hints
+
+# Python 3.7+ (included in standard library)
